@@ -1,5 +1,7 @@
 # lyricglow
 
+<img src="icon.png" width="96" alt="lyricglow icon">
+
 Synced lyrics on your Windows desktop with chat bubbles, album-colored glow and emoji bursts.
 
 Inspired by Lumn and Verci. Lyrics come from [LRCLIB](https://lrclib.net). Built with help from Claude.
@@ -26,23 +28,13 @@ Inspired by Lumn and Verci. Lyrics come from [LRCLIB](https://lrclib.net). Built
 1. Play a song in your music player.
 2. In the same window, run:
 
-       py overlay.py
+       py app.py
 
-Clicks pass through the overlay. To close it, click the Command Prompt window and press **Ctrl+C**.
+Clicks pass through the overlay. To open settings or quit, right-click the lyricglow icon near the clock.
 
 ## Customize
 
-Open `overlay.py` in Notepad, change the settings near the top, save and run it again.
-
-| Setting | What it changes |
-|---|---|
-| `STYLE` | `"chat"`, `"bubbles"` or `"pop"` |
-| `FONT_SIZE` | Text size |
-| `DIM` | How dark the chat backdrop is |
-| `GLOW_WIDTH` | How far the edge glow spreads |
-| `SASS_CHANCE` | How often emoji stickers appear (0 to 1) |
-| `HYPE_ARTIST` | Artist who gets extra emojis (lowercase) |
-| `BURST` | Number of emojis in each burst |
+Use the settings window to change the theme, lyric style, font, text size, backdrop, glow and emojis. Your choices are saved.
 
 ## Problems?
 
@@ -50,7 +42,7 @@ Open `overlay.py` in Notepad, change the settings near the top, save and run it 
 - **`No module named ...`:** run the install command again.
 - **No lyrics:** some songs have no synced lyrics on LRCLIB. Try a popular song.
 - **Nothing happens:** check that your player appears in Windows' media controls, and pause other players.
-- **Choppy:** lower `BURST` and `GLOW_WIDTH`, or set `DIM = 0`.
+- **Choppy:** turn down the burst emojis, glow width and backdrop darkness in settings.
 
 ## Limits
 
