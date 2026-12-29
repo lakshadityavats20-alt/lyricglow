@@ -3,7 +3,7 @@
 
 Synced lyrics on your Windows desktop with chat bubbles, album-colored glow and emoji bursts.
 
-Inspired by Lumn and Verci. Lyrics come from LRCLIB. Built with help from Claude.
+Inspired by Lumn and Verci. Lyrics come from LRCLIB. 
 
 ## Run it
 You need Windows and Python.
